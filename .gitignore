@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+server/venv/
+server/.env
+server/data/
+
+# Android
+glasses/.gradle/
+glasses/build/
+glasses/app/build/
+glasses/local.properties
+*.apk
+*.keystore
+
+# System
+.DS_Store
+Thumbs.db
+
+# 构建产物
+dist/

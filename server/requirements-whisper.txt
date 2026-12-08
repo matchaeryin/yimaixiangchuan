@@ -1,0 +1,2 @@
+# 仅当 LABLENS_ASR_PROVIDER=whisper 时需要；服务器 1.9GB 内存不建议安装
+faster-whisper>=1.1.0

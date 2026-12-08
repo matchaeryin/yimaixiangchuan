@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 字母 L，代表 LabLens -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M42,34 L49,34 L49,65 L68,65 L68,72 L42,72 Z" />
+</vector>
